@@ -1,5 +1,3 @@
-ServiceStudio_Universal
-
 ServiceStudio_Universal是一款可以修改Windows設定及服務的修改器
 
 預設語言是:繁體中文(zh.tw)支援多國語言
